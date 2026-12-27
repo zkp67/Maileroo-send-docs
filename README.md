@@ -27,8 +27,8 @@ import os
 from maileroo import MailerooClient, EmailAddress
 client = MailerooClient("<你的sending-key>")
 ref = client.send_basic_email({
-    "from": EmailAddress("<你的邮箱前缀>@<你申请的域名前缀>.maileroo.app", "<名称>"),
-    "to": [EmailAddress("<收信人邮箱>", "测试")],
+    "from": EmailAddress("<你的邮箱前缀>@<你申请的域名前缀>.maileroo.app", "<发信名称>"),
+    "to": [EmailAddress("<收信人邮箱>", "<称呼>")],
     "subject": "<邮件主题>",
     "html": "<HTML内容>",
     "plain": "<纯文字正文>",
